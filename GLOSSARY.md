@@ -101,6 +101,28 @@ Text a person writes for a **topic**, for example the decision taken. A topic ha
 
 A **task** a person designates to move a **topic** forward. A topic has at most one and may have none. The term does not cover what Daymux infers from the state of an **item**.
 
+**Calendar**
+
+A named set of **events** within an account. A person’s own calendars are distinct from those shared with them or subscribed to.
+_Avoid_: agenda, which means only the agenda of a meeting
+
+**Event**
+
+An **item** that comes from a **calendar**, with a start and an end or lasting the whole day.
+_Avoid_: appointment
+
+**Occurrence**
+
+One dated instance of a recurring **event**. Each occurrence is an **item** of its own.
+
+**Series**
+
+All the **occurrences** of one recurring **event**, as the **calendar** states them.
+
+**Invitation**
+
+An **event** organised by someone else to which a person is invited, whatever their reply. While it awaits that reply, it is a **request**.
+
 **Module**
 
 A part of the home screen that presents a selection of items according to display rules. It adds neither a source nor a behavior to Daymux.
