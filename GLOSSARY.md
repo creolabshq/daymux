@@ -10,7 +10,7 @@ All content received from Daymux’s sources and readable offline on a device, i
 
 **Personal entry**
 
-Text a person writes or copies into Daymux themselves, or a choice they record there. In a note linked to an email, the entry includes the passages copied by hand and excludes the automatically added preview.
+Text a person writes or copies into Daymux themselves, or a choice they record there. In a **context note**, the entry includes the passages copied by hand. The preview of an **item** shown beside it is not part of it.
 
 **Stage**
 
@@ -47,6 +47,33 @@ A latest date received with a **request** or set for oneself on a **task**.
 **Moot task**
 
 A **task** whose only reason for existing disappeared before it was done. It counts neither among the tasks to do nor among the tasks done.
+
+**Item**
+
+A piece of content received from one of Daymux’s sources, such as an email, a calendar event, a ticket, a pull request or a thread.
+
+**Topic**
+
+What a person chooses to follow across several tools. It exists only if they create it and carries the name they give it.
+_Avoid_: subject, project, folder
+
+**Membership**
+
+The belonging of an **item** or a **task** to a **topic**, always chosen by the person. One item can have several memberships, each independent of the others.
+_Avoid_: attachment
+
+**Source link**
+
+An explicit link between two **items**, provided by a source, such as a pull request that resolves a ticket. It lets Daymux suggest a **membership** without creating it.
+_Avoid_: reference
+
+**Context note**
+
+Text a person writes for a **topic**, for example the decision taken. A topic has at most one and Daymux never writes in it.
+
+**Next action**
+
+A **task** a person designates to move a **topic** forward. A topic has at most one and may have none. The term does not cover what Daymux infers from the state of an **item**.
 
 **Module**
 
