@@ -1,49 +1,71 @@
 # Daymux
 
-Daymux aide à choisir par quoi commencer la journée et quoi reprendre après une réunion.
+Daymux helps you choose what to start the day with and what to pick back up after a meeting.
 
-## Vocabulaire
+## Language
 
-**Archive locale**
+**Local archive**
 
-Ensemble des contenus reçus des sources de Daymux et consultables hors ligne sur un appareil, y compris les éléments déjà traités. Chaque appareil a sa propre archive.
+All content received from Daymux’s sources and readable offline on a device, including items already handled. Each device has its own archive.
 
-**Saisie personnelle**
+**Personal entry**
 
-Texte qu’une personne écrit ou copie elle-même dans Daymux, ou choix qu’elle y enregistre. Dans une note liée à un mail, la saisie inclut les passages copiés à la main et exclut l’aperçu ajouté automatiquement.
+Text a person writes or copies into Daymux themselves, or a choice they record there. In a note linked to an email, the entry includes the passages copied by hand and excludes the automatically added preview.
 
-**Étape**
+**Stage**
 
-Évolution de Daymux qui rend au moins un usage possible ou l’améliore. Son bénéfice se vérifie même si aucune autre étape ne suit.
+A change to Daymux that makes at least one use possible or improves it. Its benefit can be verified even if no other stage follows.
 
-**Priorité personnelle**
+**Personal priority**
 
-Préférence pour voir Daymux couvrir un usage avant un autre. Elle ne crée pas à elle seule une **dépendance entre usages**.
+A preference for Daymux to cover one use before another. On its own it does not create a **use dependency**.
 
-**Dépendance entre usages**
+**Use dependency**
 
-Lien entre deux usages lorsque l’un ne peut aboutir sans un résultat que seul l’autre peut fournir.
+A link between two uses where one cannot succeed without a result that only the other can provide.
 
-**Demande**
+**Request**
 
-Action ou réponse attendue d’une personne, qu’elle ait ou non choisi d’en faire une **tâche**.
+An action or reply expected from a person, whether or not they have chosen to make it a **task**.
 
-**Tâche**
+**Task**
 
-Action que l’on choisit d’accomplir. Elle peut exister sans **demande**, sans **jour prévu** et sans **échéance**.
+An action one chooses to carry out. It can exist without a **request**, a **planned day** or a **deadline**.
 
-**Jour prévu**
+**Planned day**
 
-Jour choisi pour accomplir une **tâche**, indépendamment de son éventuelle **échéance**.
+The day chosen to carry out a **task**, independent of any **deadline**.
 
-**Tâche du jour**
+**Today’s task**
 
-**Tâche** dont le **jour prévu** est aujourd’hui. Une **échéance** aujourd’hui ne suffit pas à en faire une tâche du jour.
+A **task** whose **planned day** is today. A **deadline** today is not enough to make it a today’s task.
 
-**Échéance**
+**Deadline**
 
-Date limite que l’on reçoit avec une **demande** ou que l’on se fixe pour une **tâche**.
+A latest date received with a **request** or set for oneself on a **task**.
 
-**Tâche sans objet**
+**Moot task**
 
-**Tâche** dont la seule raison d’être a disparu avant sa réalisation. Elle ne compte ni parmi les tâches à faire ni parmi les tâches faites.
+A **task** whose only reason for existing disappeared before it was done. It counts neither among the tasks to do nor among the tasks done.
+
+**Module**
+
+A part of the home screen that presents a selection of items according to display rules. It adds neither a source nor a behavior to Daymux.
+
+**Workspace**
+
+A named, ordered set of **modules** belonging to one person. It owns none of the items it displays.
+_Avoid_: shared space, team space
+
+**Theme**
+
+A set of appearance settings applied to all of Daymux, independent of **workspaces**.
+
+**Slot to fill**
+
+A place left in a **module**’s display rule for a value that is not yet chosen or no longer is.
+
+**Template**
+
+A copy of a **theme**, a **module** or a **workspace** handed to another person, with nothing specific to its author and no link to the original.
+_Avoid_: model, shared configuration
