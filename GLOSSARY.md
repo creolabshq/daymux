@@ -78,6 +78,31 @@ A **task** whose only reason for existing disappeared before it was done. It cou
 
 A piece of content received from one of Daymux’s sources, such as an email, a calendar event, a ticket, a pull request or a thread.
 
+**Email conversation**
+
+The emails a mail service groups as one exchange between the same people. It is listed and counted once, while each email in it remains an **item**.
+_Avoid_: thread, exchange
+
+**Email to handle**
+
+An **email conversation** carrying a **request** that is still waiting: neither handled nor taken over by a **task**.
+_Avoid_: unread email, actionable email
+
+**Email to read**
+
+An **email conversation** addressed to a person in which nothing is expected of them. Whether they opened it does not change this.
+_Avoid_: unread email
+
+**Tool notification**
+
+An email a tool sends automatically about something that happened there, such as a review request or an invitation.
+_Avoid_: alert, notification email
+
+**Promotional email**
+
+An email sent in bulk to promote or inform, such as an offer or a newsletter.
+_Avoid_: advertising, newsletter, spam
+
 **Topic**
 
 What a person chooses to follow across several tools. It exists only if they create it and carries the name they give it.
