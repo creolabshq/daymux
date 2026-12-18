@@ -30,6 +30,33 @@ The account through which Daymux received an **item**. Any action on the item go
 A proposed code change submitted for review, whatever the code platform calls it.
 _Avoid_: merge request
 
+**Own pull request**
+
+A **pull request** authored by one of a person’s accounts, including those their agents open under it.
+
+**Review request**
+
+A **request** to review a **pull request**, addressed to a person by name. It ends when they submit a review, when it is withdrawn, or when the pull request is merged or closed.
+
+**Pending step**
+
+What a **pull request** is waiting for and from whom, inferred by Daymux from its state at the source. It can wait for the person, for someone else, for automation or for another pull request.
+_Avoid_: next action, status, turn, wait
+
+**Open discussion**
+
+A review thread on a **pull request** that is not resolved at the source, whoever wrote it.
+_Avoid_: open comment
+
+**Stacked pull request**
+
+A **pull request** built on another pull request that is not yet merged.
+
+**Mergeable**
+
+Said of an **own pull request** the person can merge now: the platform allows it, no check is running or unknown, no **open discussion** or change request remains, it is not a draft and no unmerged pull request sits below it. A failed check the platform does not require leaves it mergeable.
+_Avoid_: green
+
 **Local archive**
 
 All content received from Daymux’s sources and readable offline on a device, including items already handled. Each device has its own archive.
