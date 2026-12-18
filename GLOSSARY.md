@@ -4,6 +4,32 @@ Daymux helps you choose what to start the day with and what to pick back up afte
 
 ## Language
 
+**Device**
+
+A phone or computer on which a person uses Daymux.
+
+**Host machine**
+
+A machine on which T3 Code threads run. It is not necessarily a **device**.
+
+**Reference service**
+
+A service a person actually uses, named so that scenarios can be checked. Replacing it does not change what Daymux must do.
+_Avoid_: supported service, required service
+
+**Example service**
+
+A service cited to illustrate a capability, with no commitment to cover it.
+
+**Origin account**
+
+The account through which Daymux received an **item**. Any action on the item goes through it.
+
+**Pull request**
+
+A proposed code change submitted for review, whatever the code platform calls it.
+_Avoid_: merge request
+
 **Local archive**
 
 All content received from Daymux’s sources and readable offline on a device, including items already handled. Each device has its own archive.
